@@ -1,0 +1,9 @@
+{
+  "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8e108"},
+  "schemaVersion": 1,
+  "bookId": {"$oid": "66f1a0b2c3d4e5f6a7b8b101"},
+  "customer": {"_id": {"$oid": "66f1a0b2c3d4e5f6a7b8c106"}, "name": "Alikhan Nurlanov"},
+  "rating": 4,
+  "text": "Nice paper and cover, fun story.",
+  "createdAt": {"$date": "2026-11-27T18:30:00Z"}
+}

@@ -1,0 +1,39 @@
+{
+  "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8d107"},
+  "schemaVersion": 1,
+  "orderNumber": "KB-2026-000007",
+  "customer": {
+    "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8c101"},
+    "name": "Aruzhan Bekova",
+    "phone": "+77015550101"
+  },
+  "items": [
+    {
+      "bookId": {"$oid": "66f1a0b2c3d4e5f6a7b8b103"},
+      "title": "The Hobbit",
+      "price": 5900,
+      "qty": 1
+    },
+    {
+      "bookId": {"$oid": "66f1a0b2c3d4e5f6a7b8b105"},
+      "title": "Crime and Punishment",
+      "price": 4800,
+      "qty": 1
+    }
+  ],
+  "total": 10700,
+  "shippingAddress": {
+    "city": "Astana",
+    "street": "Kabanbay Batyr Ave 42, apt 17",
+    "zip": "010000"
+  },
+  "status": "delivered",
+  "statusHistory": [
+    {"status": "new", "at": {"$date": "2026-12-01T09:10:00Z"}},
+    {"status": "paid", "at": {"$date": "2026-12-01T21:10:00Z"}},
+    {"status": "packed", "at": {"$date": "2026-12-02T09:10:00Z"}},
+    {"status": "shipped", "at": {"$date": "2026-12-02T21:10:00Z"}},
+    {"status": "delivered", "at": {"$date": "2026-12-03T09:10:00Z"}}
+  ],
+  "createdAt": {"$date": "2026-12-01T09:10:00Z"}
+}

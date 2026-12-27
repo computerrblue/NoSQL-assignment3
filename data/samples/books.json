@@ -1,0 +1,57 @@
+{
+  "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8b101"},
+  "schemaVersion": 1,
+  "isbn": "9780060853983",
+  "title": "Good Omens",
+  "authors": [
+    {"_id": {"$oid": "66f1a0b2c3d4e5f6a7b8a101"}, "name": "Neil Gaiman"},
+    {"_id": {"$oid": "66f1a0b2c3d4e5f6a7b8a102"}, "name": "Terry Pratchett"}
+  ],
+  "categories": ["fantasy", "humor"],
+  "price": 5400,
+  "stock": 25,
+  "soldCount": 7,
+  "year": 2006,
+  "pages": 412,
+  "language": "en",
+  "description": "An angel and a demon team up to stop the end of the world.",
+  "ratingSum": 26,
+  "ratingCount": 6,
+  "recentReviews": [
+    {
+      "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8e102"},
+      "customerName": "Daniyar Omarov",
+      "rating": 4,
+      "text": "Great dialogues, slow start.",
+      "createdAt": {"$date": "2026-10-17T21:10:00Z"}
+    },
+    {
+      "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8e104"},
+      "customerName": "Madina Serikova",
+      "rating": 5,
+      "text": "Aziraphale and Crowley are the best duo.",
+      "createdAt": {"$date": "2026-10-30T10:40:00Z"}
+    },
+    {
+      "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8e105"},
+      "customerName": "Timur Akhmetov",
+      "rating": 3,
+      "text": "Good, but some jokes are hard to get.",
+      "createdAt": {"$date": "2026-11-10T14:25:00Z"}
+    },
+    {
+      "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8e107"},
+      "customerName": "Dana Iskakova",
+      "rating": 5,
+      "text": "Bought it after the series, the book is better.",
+      "createdAt": {"$date": "2026-11-20T16:50:00Z"}
+    },
+    {
+      "_id": {"$oid": "66f1a0b2c3d4e5f6a7b8e108"},
+      "customerName": "Alikhan Nurlanov",
+      "rating": 4,
+      "text": "Nice paper and cover, fun story.",
+      "createdAt": {"$date": "2026-11-27T18:30:00Z"}
+    }
+  ]
+}

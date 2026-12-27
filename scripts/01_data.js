@@ -23,7 +23,10 @@ db.authors.insertMany([
   { _id: A(6), schemaVersion: 1, name: "Mikhail Bulgakov", country: "Russia", birthYear: 1891, bio: "Russian writer and playwright." },
   { _id: A(7), schemaVersion: 1, name: "Martin Kleppmann", country: "Germany", bio: "Researcher in distributed systems." },
   { _id: A(8), schemaVersion: 1, name: "Andrew Hunt", country: "United States", bio: "Programmer and co-founder of the Pragmatic Bookshelf." },
-  { _id: A(9), schemaVersion: 1, name: "David Thomas", country: "United Kingdom", bio: "Programmer and co-founder of the Pragmatic Bookshelf." }
+  { _id: A(9), schemaVersion: 1, name: "David Thomas", country: "United Kingdom", bio: "Programmer and co-founder of the Pragmatic Bookshelf." },
+  { _id: A(10), schemaVersion: 1, name: "Jean-Paul Sartre", country: "France", birthYear: 1905, bio: "French philosopher and writer, one of the main figures of existentialism." },
+  { _id: A(11), schemaVersion: 1, name: "Albert Camus", country: "France", birthYear: 1913, bio: "French writer and philosopher born in Algeria, Nobel Prize in Literature 1957." },
+  { _id: A(12), schemaVersion: 1, name: "Franz Kafka", country: "Czech Republic", birthYear: 1883, bio: "Writer from Prague who wrote in German." }
 ])
 
 // ---------- books (rating, reviews and soldCount are filled below) ----------
@@ -42,7 +45,10 @@ db.books.insertMany([
   book(5, "Crime and Punishment", "9780143058144", [a(5, "Fyodor Dostoevsky")], ["classics"], 4800, 18, 2002, 671, "A poor student commits a murder and cannot live with it."),
   book(6, "The Master and Margarita", "9780141180144", [a(6, "Mikhail Bulgakov")], ["classics", "fantasy"], 5100, 22, 1997, 412, "The devil visits Moscow in the 1930s."),
   book(7, "Designing Data-Intensive Applications", "9781449373320", [a(7, "Martin Kleppmann")], ["programming"], 24500, 9, 2017, 616, "How modern data systems store and process data."),
-  book(8, "The Pragmatic Programmer", "9780135957059", [a(8, "Andrew Hunt"), a(9, "David Thomas")], ["programming"], 21900, 7, 2019, 352, "Practical advice for software developers.")
+  book(8, "The Pragmatic Programmer", "9780135957059", [a(8, "Andrew Hunt"), a(9, "David Thomas")], ["programming"], 21900, 7, 2019, 352, "Practical advice for software developers."),
+  book(9, "Nausea", "9780811220309", [a(10, "Jean-Paul Sartre")], ["classics"], 6900, 11, 2013, 192, "A historian in a small French town starts to feel sick of existence itself."),
+  book(10, "The Stranger", "9780679720201", [a(11, "Albert Camus")], ["classics"], 5700, 16, 1989, 144, "A man who shows no feelings kills a stranger and is put on trial."),
+  book(11, "The Trial", "9780805209990", [a(12, "Franz Kafka")], ["classics"], 6400, 13, 1999, 304, "A bank clerk is arrested and never learns what he is accused of.")
 ])
 
 // ---------- customers ----------
@@ -143,5 +149,5 @@ addReview(8, B(1), C(6), 4, "Nice paper and cover, fun story.", "2026-11-27T18:3
 addReview(9, B(7), C(6), 5, "Hard to read but explains replication really well.", "2026-12-02T20:20:00Z")
 addReview(10, B(4), C(4), 4, "Scary how modern it feels.", "2026-12-16T12:00:00Z")
 
-// check: 9 authors, 8 books, 6 customers, 11 orders, 10 reviews
+// check: 12 authors, 11 books, 6 customers, 11 orders, 10 reviews
 print("authors " + db.authors.countDocuments() + ", books " + db.books.countDocuments() + ", customers " + db.customers.countDocuments() + ", orders " + db.orders.countDocuments() + ", reviews " + db.reviews.countDocuments())
